@@ -19,7 +19,7 @@
 
 B.Tech in Computer Engineering at Sardar Patel Institute of Technology (SPIT), Mumbai (2023–2027), with a minor in UI/UX Design from Pearl Academy. CGPA: 8.06.
 
-I build practical, production-minded software — desktop tools that automate real business workflows, computer vision systems trained on domain-specific data, and systems that evaluate the reliability of LLM outputs. Comfortable across the stack: from model training to backend APIs to packaged, end-user-ready applications.
+I build practical, production-minded software desktop tools that automate real business workflows, computer vision systems trained on domain-specific data, and systems that evaluate the reliability of LLM outputs. Comfortable across the stack: from model training to backend APIs to packaged, end-user-ready applications.
 
 <br>
 
@@ -88,14 +88,3 @@ Co-organized the SPIT Alumni Meet; led a 12-member creatives team and managed op
 | [SQL (Intermediate)](https://drive.google.com/file/d/11ncj816LdXfdmD0BLiJW5f7uVm9H37xl/view?usp=drive_link) | HackerRank | Jun 2026 |
 
 <br>
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Siddheshinde&show_icons=true&theme=default&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Siddheshinde&theme=default&hide_border=true" width="48%" />
-</p>
-
-<br>
-
-<p align="center"><sub>Reach me at <a href="mailto:siddhesh.shinde23@spit.ac.in">siddhesh.shinde23@spit.ac.in</a></sub></p>
