@@ -1,117 +1,101 @@
-<h1 align="center">Hi there 👋, I'm Siddhesh Shinde</h1>
-<h3 align="center">Computer Engineering Student | Building with AI, Computer Vision & Full-Stack</h3>
+<h1 align="center">Siddhesh Shinde</h1>
+<h3 align="center">Computer Engineering Student · Computer Vision, ML & Full-Stack Development</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/your-github"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
-  <a href="mailto:siddhesh19205@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:siddhesh.shinde23@spit.ac.in">
+    <img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/siddheshvshinde">
+    <img src="https://img.shields.io/badge/LinkedIn-333333?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Siddheshinde">
+    <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" />
+  </a>
 </p>
 
----
+<br>
 
-### 🎓 About Me
+## About
 
-- 🎓 B.Tech in **Computer Engineering** @ Sardar Patel Institute of Technology (SPIT), Mumbai — *2023–2027*
-- 🎨 Pursuing a Minor in **UI/UX Design** @ Pearl Academy
-- 📊 CGPA: **8.06**
-- 💡 Interested in **Computer Vision, Machine Learning, and Full-Stack Development**
-- 🚀 I like building practical tools that solve real workflow problems — from automated catalog generation to AI-powered nutrition tracking
+B.Tech in Computer Engineering at Sardar Patel Institute of Technology (SPIT), Mumbai (2023–2027), with a minor in UI/UX Design from Pearl Academy. CGPA: 8.06.
 
----
+I build practical, production-minded software — desktop tools that automate real business workflows, computer vision systems trained on domain-specific data, and systems that evaluate the reliability of LLM outputs. Comfortable across the stack: from model training to backend APIs to packaged, end-user-ready applications.
 
-### 🛠️ Tech Stack
+<br>
 
-**Languages**
+## Technical Skills
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+**Languages** — Java, Python, JavaScript, SQL, C, HTML/CSS
 
-**Frameworks & Libraries**
+**Frameworks & Libraries** — Flask, React, React Native, Node.js, Express.js, NumPy, Pandas, Scikit-learn
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+**Machine Learning & AI** — Computer Vision, YOLOv8
 
-**ML / Computer Vision**
+**Tools & Platforms** — Git, Docker, Firebase, MySQL, Postman, Roboflow, Blender, Figma
 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat&logoColor=black)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat&logo=onnx&logoColor=white)
+**Core Concepts** — Data Structures & Algorithms, OOP, DBMS, REST APIs, Computer Networks, Operating Systems
 
-**Tools & Platforms**
+<br>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white)
+## Projects
 
----
+### [Catalog Studio](https://github.com/Siddheshinde/garment-catalog-automation)
+`Python` `PyQt6` `OpenCV` `Pillow` `ReportLab` `ONNX Runtime` — *Apr 2026*
 
-### 🚀 Featured Projects
+Client-facing desktop application for a garment export company, replacing manual photo editing, layout design, and PDF assembly with a single one-click pipeline.
+- Multi-threaded architecture (PyQt6 `QThread`) to keep the UI responsive during compute-heavy image processing
+- Two-stage background removal: U2Net via ONNX Runtime as primary, OpenCV GrabCut as automatic fallback — fully local, no per-image API cost
+- Packaged as a standalone Windows executable with PyInstaller; cut catalog preparation time from 2–4 hours to under 2 minutes
 
-#### 🗂️ [Catalog Studio](#)
-*Python · PyQt6 · OpenCV · Pillow · ReportLab · ONNX Runtime*
-A client-facing desktop app for a garment export company that automates photo editing, layout design, and PDF catalog assembly into a one-click pipeline. Uses a two-stage AI background-removal system (U2Net via ONNX + OpenCV GrabCut fallback) and cuts catalog prep time from 2–4 hours to under 2 minutes.
+### [NutriLens-AI](https://github.com/Siddheshinde/NutriLens)
+`React Native` `YOLOv8` `Flask` `Firebase` — *Dec 2025*
 
-#### 🍱 [NutriLens-AI](#)
-*React Native · YOLOv8 · Flask · Firebase*
-An Indian food recognition and nutrition tracker powered by a custom-trained YOLOv8s model (89.4% mAP@0.5 across 15 classes) on a self-curated dataset of 1,100+ images. Includes BMI/BMR-based goal setting, streak heatmaps, and Firebase-backed meal logging.
+Indian food recognition and nutrition tracker built on a custom-trained object detection model.
+- Trained a custom YOLOv8s model achieving 89.4% mAP@0.5 across 15 food classes
+- Curated and annotated a domain-specific Indian food dataset (1,100+ images, 3,400+ augmented samples), improving multi-item detection accuracy by 28.7%
+- Built Flask REST APIs for detection, per-item nutrition estimation, and result aggregation
+- Implemented BMI/BMR-based goal setting, streak heatmaps, Firebase Auth, and Firestore-backed meal logging
 
-#### 🛡️ [LLM WatchDogs](#)
-*Python · Ollama · Llama3 · Nomic Embeddings*
-A black-box LLM monitoring system that detects hallucination and overconfidence using uncertainty and paraphrase-consistency scoring — no ground truth required. Classifies responses into a RELIABLE/OVERCONFIDENT/UNSTABLE/AMBIGUOUS risk matrix, validated across 48 queries in 6 categories.
+### [LLM WatchDogs](https://github.com/Siddheshinde/LLM_WatchDawgs)
+`Python` `Ollama` `Llama3` `Nomic Embeddings` `NumPy` — *May 2026*
 
-> 🔗 Replace the `#` links above with your actual repo URLs
+Black-box LLM behavioral monitoring system that detects hallucination and overconfidence without requiring ground truth labels.
+- Measures answer uncertainty and paraphrase consistency using semantic embeddings
+- 2×2 risk classification matrix (Reliable / Overconfident / Unstable / Ambiguous) with a weighted score: `0.6 × uncertainty + 0.4 × (1 − consistency)`
+- 7+ module pipeline covering risk scoring, behavior evaluation, drift detection, and alerting
+- Validated on 48 queries across 6 categories (factual, adversarial, impossible); 64.6% classified reliable, average risk score 0.096
 
----
+<br>
 
-### 🏆 Leadership & Activities
+## Leadership
 
-- 🎤 **Director, Oculus 2026** (SPIT) — Led 120+ volunteers across a 3-day, 20+ event fest that scaled attendance to 7,000+ (2× growth), including a 3,500+ attendee ProNite and a 2,500+ attendee Red Bull DJ Night.
-- 🎨 **Head of Creatives & Ops Head, Aelaan-E-Jung** (SPIT) — Led a 12-member creatives team and managed operations for a ₹70K prize-pool dance competition.
+**Director, Oculus 2026** — SPIT · *Oct 2025 – Mar 2026*
+Directed 120+ volunteers across a 3-day, 20+ event fest, scaling attendance to 7,000+ (2× growth). Ran Marketing, Events, Operations, and Finance; initiated the first SPIT–SPCE collaboration in ~10 years. Headlined ProNite with Sachin–Jigar (3,500+ attendees) and a DJ Night with Red Bull (2,500+ attendees).
 
----
+**Head of Creatives & Ops Head, Aelaan-E-Jung** — SPIT · *2024 – 2025*
+Co-organized the SPIT Alumni Meet; led a 12-member creatives team and managed operations for a ₹70K prize-pool dance competition.
 
-### 📜 Certifications
+<br>
 
-- Docker Foundations Professional Certificate — LinkedIn Learning (2026)
-- Oracle OCI 2025 Foundations Associate — Oracle (2025)
-- Deloitte Technology & Data Analytics Job Simulation — Forage (2025)
-- SQL (Intermediate) — HackerRank (2026)
+## Certifications
 
----
+| Certificate | Issuer | Date |
+|---|---|---|
+| [Docker Foundations Professional Certificate](https://drive.google.com/file/d/1gh08vGScMZJaCpnWdpJ2bQvOgNe74yyw/view?usp=sharing) | LinkedIn Learning | Jan 2026 |
+| [Oracle OCI 2025 Foundations Associate](https://drive.google.com/file/d/1iFYsHWBzdiq7-YpKUEpMMggW2IMw-Vl5/view?usp=drive_link) | Oracle | Sep 2025 |
+| [Deloitte Technology Job Simulation](https://drive.google.com/file/d/1DtaANo2-y5ApF4JNJLVTZb79tD68gqbk/view?usp=drive_link) | Forage | Jul 2025 |
+| [Deloitte Data Analytics Job Simulation](https://drive.google.com/file/d/1cvbH_lR0PYBN9IEm5c__G3ey2XXMtEqt/view?usp=drive_link) | Forage | Jul 2025 |
+| [SQL (Intermediate)](https://drive.google.com/file/d/11ncj816LdXfdmD0BLiJW5f7uVm9H37xl/view?usp=drive_link) | HackerRank | Jun 2026 |
 
-### 📊 GitHub Stats
+<br>
+
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Siddheshinde&show_icons=true&theme=default&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Siddheshinde&theme=default&hide_border=true" width="48%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical" width="60%" />
-</p>
+<br>
 
----
-
-### 📫 Let's Connect
-
-<p align="center">
-  📧 <a href="mailto:siddhesh.shinde23@spit.ac.in">siddhesh.shinde23@spit.ac.in</a> &nbsp;|&nbsp;
-  💼 <a href="#">LinkedIn</a> &nbsp;|&nbsp;
-  💻 <a href="#">GitHub</a> &nbsp;|&nbsp;
-  🧩 <a href="#">LeetCode</a>
-</p>
+<p align="center"><sub>Reach me at <a href="mailto:siddhesh.shinde23@spit.ac.in">siddhesh.shinde23@spit.ac.in</a></sub></p>
